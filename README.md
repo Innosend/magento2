@@ -1,5 +1,7 @@
 # Innosend for Magento 2
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/innosend/magento2.svg)](https://packagist.org/packages/innosend/magento2)
+
 ## Installation
 
 For the complete documentation go to [innosend.gitlab.io](https://innosend.gitlab.io)
